@@ -45,12 +45,10 @@ payload:
   - DOMAIN-KEYWORD,xiaomi
 
   # 国内 AI 服务
-  - DOMAIN,chat.deepseek.com
-  - DOMAIN,api.deepseek.com
-  - DOMAIN,www.doubao.com
-  - DOMAIN,kimi.com
-  - DOMAIN,www.kimi.com
-  - DOMAIN,www.minimaxi.com
+  - DOMAIN-SUFFIX,deepseek.com
+  - DOMAIN-SUFFIX,doubao.com
+  - DOMAIN-SUFFIX,kimi.com
+  - DOMAIN-SUFFIX,minimaxi.com
 
   # 360
   - DOMAIN-SUFFIX,360.com
