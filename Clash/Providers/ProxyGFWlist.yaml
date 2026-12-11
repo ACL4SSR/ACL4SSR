@@ -546,6 +546,7 @@ payload:
   - DOMAIN-SUFFIX,businessinsider.com
   - DOMAIN-SUFFIX,businesstoday.com.tw
   - DOMAIN-SUFFIX,busu.org
+  - DOMAIN-SUFFIX,buygpt.pro
   - DOMAIN-SUFFIX,buzzorange.com
   - DOMAIN-SUFFIX,buzzsprout.com
   - DOMAIN-SUFFIX,bvpn.com
@@ -791,6 +792,7 @@ payload:
   - DOMAIN-SUFFIX,codeskulptor.org
   - DOMAIN-SUFFIX,cofacts.tw
   - DOMAIN-SUFFIX,coffeemanga.to
+  - DOMAIN-SUFFIX,cohere.com
   - DOMAIN-SUFFIX,coinbase.com
   - DOMAIN-SUFFIX,coinbene.com
   - DOMAIN-SUFFIX,coinex.com
