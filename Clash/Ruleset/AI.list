@@ -1,5 +1,5 @@
 # 内容：内容：AI平台-国外
-# 数量：62条
+# 数量：63条
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,antigravity
 DOMAIN-KEYWORD,claude
@@ -57,6 +57,7 @@ DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,antigravity-unleash.goog
