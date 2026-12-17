@@ -1,9 +1,6 @@
 payload:
   # 内容：Bilibili 哔哩哔哩
   # 数量：21条
-  # USER-AGENT,Bilibili*
-  # USER-AGENT,bili*
-  # USER-AGENT,bili-inter*
   - DOMAIN,apiintl.biliapi.net
   - DOMAIN,upos-hz-mirrorakam.akamaized.net
   - DOMAIN-SUFFIX,acg.tv
@@ -13,10 +10,13 @@ payload:
   - DOMAIN-SUFFIX,bigfunapp.cn
   - DOMAIN-SUFFIX,biliapi.com
   - DOMAIN-SUFFIX,biliapi.net
+  - DOMAIN-SUFFIX,bilibili.co
   - DOMAIN-SUFFIX,bilibili.com
   - DOMAIN-SUFFIX,bilibili.tv
   - DOMAIN-SUFFIX,biligame.com
   - DOMAIN-SUFFIX,biligame.net
+  - DOMAIN-SUFFIX,biliimg.com
+  - DOMAIN-SUFFIX,biliintl.co
   - DOMAIN-SUFFIX,bilivideo.cn
   - DOMAIN-SUFFIX,bilivideo.com
   - DOMAIN-SUFFIX,hdslb.com
