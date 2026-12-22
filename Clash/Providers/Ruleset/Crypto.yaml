@@ -26,6 +26,7 @@ payload:
   - DOMAIN-SUFFIX,btcbox.co.jp
   - DOMAIN-SUFFIX,cex.io
   - DOMAIN-SUFFIX,dogecoin.com
+  - DOMAIN-SUFFIX,nano.org
   - DOMAIN-SUFFIX,paxful.com
   - DOMAIN-SUFFIX,tether.to
   - DOMAIN-SUFFIX,dydx.exchange
