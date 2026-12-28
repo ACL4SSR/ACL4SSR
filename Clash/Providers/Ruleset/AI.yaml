@@ -1,18 +1,22 @@
 payload:
   # 内容：内容：AI平台-国外
-  # 数量：55条
+  # 数量：59条
   - DOMAIN-KEYWORD,anthropic
   - DOMAIN-KEYWORD,antigravity
   - DOMAIN-KEYWORD,claude
   - DOMAIN-KEYWORD,openai
   - DOMAIN,ai.google.dev
+  - DOMAIN,aicode.googleapis.com
+  - DOMAIN,aiplatform.googleapis.com
   - DOMAIN,aistudio.google.com
+  - DOMAIN,antigravity.google
   - DOMAIN,api.githubcopilot.com
   - DOMAIN,api.groq.com
   - DOMAIN,api.together.xyz
   - DOMAIN,bard.google.com
   - DOMAIN,console.groq.com
   - DOMAIN,copilot-proxy.githubusercontent.com
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
   - DOMAIN,gemini.google.com
   - DOMAIN,geminiweb-pa.clients.google.com
   - DOMAIN,geminiweb-pa.clients6.google.com
